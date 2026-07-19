@@ -1,0 +1,46 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: #ff7043;
+  color: white;
+}
+
+.logo {
+  margin: 0;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.welcome {
+  font-weight: bold;
+}
+
+.saved-btn,
+.logout-btn {
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.saved-btn {
+  background: white;
+  color: #ff7043;
+}
+
+.logout-btn {
+  background: #c62828;
+  color: white;
+}
+
+.saved-btn:hover,
+.logout-btn:hover {
+  opacity: 0.9;
+}
